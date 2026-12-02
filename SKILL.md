@@ -6,6 +6,11 @@ name: xhs-author
 description: "小红shu作者数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
+display_name: "小红shu作者数据｜作者信息·作者主页·博主作品·按需取回"
+display_name_en: "Xiaohongshu Author"
+description_zh: "小红shu作者数据只读技能：给关键词或笔记/博主主页链接，返回小红shu公开笔记搜索、笔记详情、评论、博主作品与粉丝数据（fans/liked/collected），输出结构化 JSON；不登录、不发布、不点赞、不评论、不关注。按量 Token 单次最多 10000 条；包月搜索 ≤40、作品 ≤30、评论 ≤20，超限返回 PLAN_LIMIT；详情无条数限制。适用于爆款选题、竞品监控、KOL 筛选与评论舆情分析。"
+description_en: "Read-only Xiaohongshu author data skill: search public notes by keyword, fetch note details and comments, retrieve creator posts and user.fans/liked/collected via profile URL or 24/29-digit user_id. Outputs structured JSON; no login, posting, likes, comments or follows. Volume Token: up to 10000 items per call; monthly plan limits: search max 40, posts max 30, comments max 20 (PLAN_LIMIT when exceeded); note details uncapped. Use for trending topic research, competitor monitoring, KOL screening and comment sentiment analysis."
+author: "新郑市怪奇信息技术工作室"
 homepage: https://www.guaikei.com
 metadata:
   openclaw:
